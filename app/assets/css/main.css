@@ -265,3 +265,36 @@ h1, .hero-title {
   display: block; /* Added to allow margin auto to center */
   margin: 2rem auto 0 auto; /* Centered with top margin */
 }
+
+/* Tag Input Styles */
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--component-bg-color);
+  color: var(--secondary-accent-color);
+  padding: 0.3rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  border: 1px solid var(--secondary-accent-color);
+}
+
+.tag-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0.4rem;
+  cursor: pointer;
+  color: var(--text-color-secondary);
+  transition: color 0.2s ease;
+}
+
+.tag-remove:hover {
+  color: var(--primary-accent-color);
+}
